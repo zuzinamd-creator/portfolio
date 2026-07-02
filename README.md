@@ -2,8 +2,6 @@
 
 Профессиональный сайт-портфолио AI Solutions Architect: статический веб-сайт с кейсами, описанием подхода и контактами. Готов к production-развёртыванию через Docker.
 
-**Репозиторий:** [github.com/zuzinamd-creator/portfolio](https://github.com/zuzinamd-creator/portfolio)
-
 ---
 
 ## Назначение проекта
@@ -36,7 +34,20 @@
 | SEO | Open Graph, Twitter Cards, `robots.txt`, `sitemap.xml` |
 | Инфраструктура | Multi-project VPS, reverse-proxy ready |
 
-Сборщик (webpack, Vite и т.п.) **не используется** — проект разворачивается как готовые статические файлы.
+---
+
+## Key Features
+
+- Production-ready Docker deployment
+- Secure non-root Nginx container
+- Reverse proxy ready
+- SEO optimized (Open Graph, Twitter Cards, robots.txt, sitemap.xml)
+- Docker healthcheck endpoint
+- Gzip compression
+- Security headers
+- Responsive design
+- Static architecture (no backend required)
+- Easy VPS deployment
 
 ---
 
@@ -57,7 +68,7 @@ portfolio/
 ├── .env.example            # Шаблон переменных окружения
 ├── .gitignore              # Исключения для Git
 ├── DEPLOY.md               # Подробная инструкция деплоя на VPS
-├── README.md               # Этот файл
+├── README.md               
 └── nginx/
     └── default.conf        # Конфигурация Nginx (gzip, headers, /health)
 ```
@@ -191,69 +202,6 @@ cp .env.example .env
 | `IMAGE_TAG` | `latest` | Тег Docker-образа для версионирования |
 
 Секреты (API keys, пароли) **не требуются** — сайт полностью статический.
-
----
-
-## Архитектура проекта
-
-```text
-Browser → VPS :HOST_PORT → Docker (portfolio-site-web) → Nginx :8080 → Static files
-```
-
-### Почему Docker
-
-- **Изоляция** — проект не конфликтует с другими контейнерами на VPS.
-- **Воспроизводимость** — одинаковое окружение локально и на сервере.
-- **Простота обновления** — `git pull` + `docker compose up -d`.
-
-### Почему Nginx
-
-- Production-ready раздача статики с корректными MIME-типами.
-- Gzip-сжатие (~200 KB HTML сжимается в 5–6 раз).
-- Security headers (X-Frame-Options, X-Content-Type-Options и др.).
-- Healthcheck endpoint `/health` для мониторинга.
-- Non-root образ (`nginxinc/nginx-unprivileged`) — принцип наименьших привилегий.
-
-### Готовность к reverse proxy
-
-- Контейнер слушает `127.0.0.1:HOST_PORT` на хосте.
-- Внутри контейнера — порт `8080`, без привязки к домену.
-- Относительные URL в HTML — нет hardcoded production-домена.
-- Шаблоны `YOUR_DOMAIN` в SEO-метаданных заменяются при подключении DNS.
-
----
-
-## Roadmap
-
-- [ ] Подключение собственного домена
-- [ ] HTTPS через reverse proxy (Let's Encrypt)
-- [ ] Замена `YOUR_DOMAIN` в canonical, OG и sitemap
-- [ ] Локальное хранение шрифтов (self-host Google Fonts)
-- [ ] Оптимизация `avatar.png` (WebP, ~100 KB)
-- [ ] Минификация inline CSS/JS
-- [ ] CI/CD (GitHub Actions: lint, build, push image)
-- [ ] Автоматический деплой на VPS
-- [ ] Аналитика (Plausible / Umami / GA4)
-- [ ] LICENSE (MIT — см. рекомендацию ниже)
-
----
-
-## Лицензия
-
-Файл `LICENSE` в репозитории **отсутствует**.
-
-**Рекомендация: [MIT License](https://opensource.org/license/mit)**
-
-| Критерий | Почему MIT |
-|----------|------------|
-| Тип проекта | Портфолио / витрина, не коммерческий SaaS |
-| Цель публикации | Демонстрация навыков, открытый исходный код |
-| Простота | Короткий текст, понятный юридически |
-| Совместимость | Стандарт для open-source, не ограничивает использование кода |
-
-Если планируется запрет на коммерческое использование дизайна — рассмотрите **CC BY-NC-SA 4.0** (только для контента, не для кода).
-
-Для добавления лицензии создайте файл `LICENSE` вручную через [choosealicense.com](https://choosealicense.com/).
 
 ---
 
