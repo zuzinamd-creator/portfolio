@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#060810">
+<meta name="color-scheme" content="dark">
+<title>Обо мне — Маргарита Зюзина · AI Solutions Architect</title>
+<meta name="description" content="Маргарита Зюзина — AI Solutions Architect. Опыт внедрения AI-систем для бизнеса: автоматизация процессов, аналитика, интеграции. Образование, подход и технологии.">
+<meta name="author" content="Маргарита Зюзина">
+<meta name="robots" content="index, follow">
+<!-- Canonical: замените YOUR_DOMAIN на реальный домен после подключения DNS -->
+<link rel="canonical" href="https://YOUR_DOMAIN/about.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/avatar.png">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="AI Solutions">
+<meta property="og:title" content="Обо мне — Маргарита Зюзина · AI Solutions Architect">
+<meta property="og:description" content="AI Solutions Architect с опытом внедрения AI-систем для бизнеса. Автоматизация, аналитика, измеримый эффект.">
+<meta property="og:url" content="https://YOUR_DOMAIN/about.html">
+<meta property="og:image" content="https://YOUR_DOMAIN/avatar.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Обо мне — Маргарита Зюзина · AI Solutions Architect">
+<meta name="twitter:description" content="AI Solutions Architect: внедрение AI-систем для бизнеса с фокусом на измеримый результат.">
+<meta name="twitter:image" content="https://YOUR_DOMAIN/avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
+<style>
+  :root {
+    --bg: #060810;
+    --bg2: #0d1117;
+    --surface: #111827;
+    --border: rgba(255,255,255,0.07);
+    --border2: rgba(255,255,255,0.12);
+    --text: #f0f4ff;
+    --text2: #8b9ec7;
+    --text3: #6a7c9e;
+    --accent: #3b7bff;
+    --accent2: #6c5ce7;
+    --accent3: #00d4aa;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --space-section-x: clamp(20px, 5vw, 62px);
+    --space-section-y: clamp(72px, 10vw, 120px);
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px rgba(59,123,255,0.55);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: #6ca4ff; }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .skip-link {
+    position: absolute;
+    top: -100%;
+    left: var(--space-section-x);
+    z-index: 200;
+    padding: 12px 20px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+  .skip-link:focus { top: 12px; }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px var(--space-section-x);
+    background: rgba(6,8,16,0.88);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+  .nav-logo span { color: var(--accent); }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: clamp(14px, 2vw, 28px);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .nav-links a {
+    color: var(--text2);
+    font-size: clamp(12px, 1.1vw, 14px);
+    font-weight: 500;
+    transition: color 0.25s var(--ease-out);
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-links a.is-active { color: var(--text); }
+  .nav-cta {
+    background: #2563eb;
+    color: #fff !important;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+  .nav-cta:hover { background: #4d8aff; color: #fff !important; }
+
+  .container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 var(--space-section-x);
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text2);
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-size: clamp(28px, 3.6vw, 40px);
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 20px;
+  }
+
+  .section-lead {
+    font-size: clamp(16px, 1.4vw, 18px);
+    color: var(--text2);
+    line-height: 1.7;
+    max-width: 720px;
+  }
+
+  /* ── HERO ── */
+  .about-hero {
+    position: relative;
+    padding: clamp(48px, 8vw, 88px) 0 clamp(64px, 10vw, 100px);
+    overflow: hidden;
+  }
+  .about-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 15% 20%, rgba(59,123,255,0.12) 0%, transparent 65%),
+      radial-gradient(ellipse 50% 40% at 90% 70%, rgba(108,92,231,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .about-hero-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr minmax(260px, 380px);
+    gap: clamp(40px, 6vw, 72px);
+    align-items: center;
+  }
+  .about-hero-content { max-width: 600px; }
+  .about-hero-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  .about-hero h1 {
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .about-hero-role {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(18px, 2vw, 22px);
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 28px;
+  }
+  .about-hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: var(--text2);
+    font-size: clamp(16px, 1.4vw, 18px);
+    line-height: 1.75;
+  }
+  .about-hero-photo {
+    position: relative;
+    justify-self: end;
+    width: 100%;
+    max-width: 380px;
+  }
+  .about-hero-photo-frame {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border2);
+    background: var(--surface);
+    aspect-ratio: 4 / 5;
+    box-shadow: 0 32px 80px rgba(0,0,0,0.45);
+  }
+  .about-hero-photo-frame::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(160deg, rgba(59,123,255,0.15) 0%, transparent 45%);
+    z-index: 1;
+    pointer-events: none;
+  }
+  .about-hero-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .about-hero-photo-glow {
+    position: absolute;
+    inset: -20%;
+    background: radial-gradient(circle, rgba(59,123,255,0.2) 0%, transparent 70%);
+    filter: blur(40px);
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  /* ── SECTIONS ── */
+  .about-section {
+    padding: var(--space-section-y) 0;
+    border-top: 1px solid var(--border);
+  }
+  .about-section--alt { background: var(--bg2); }
+
+  /* Usefulness */
+  .usefulness-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+  }
+  .usefulness-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: rgba(17,24,39,0.55);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text);
+    transition: border-color 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+  }
+  .usefulness-chip::before {
+    content: '✔';
+    color: var(--accent3);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  @media (hover: hover) {
+    .usefulness-chip:hover {
+      border-color: rgba(59,123,255,0.3);
+      transform: translateY(-2px);
+    }
+  }
+
+  /* Approach */
+  .approach-intro {
+    margin-bottom: 40px;
+    max-width: 760px;
+    color: var(--text2);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+  .experience-card {
+    padding: 28px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: rgba(17,24,39,0.45);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: border-color 0.3s var(--ease-out);
+  }
+  @media (hover: hover) {
+    .experience-card:hover { border-color: rgba(59,123,255,0.28); }
+  }
+  .experience-card h3 {
+    font-size: clamp(17px, 1.6vw, 20px);
+    font-weight: 600;
+    color: var(--text);
+  }
+  .experience-card p {
+    font-size: 14px;
+    color: var(--text2);
+    line-height: 1.65;
+  }
+  .approach-closing {
+    padding: 28px 32px;
+    border-radius: var(--radius);
+    border-left: 3px solid var(--accent);
+    background: rgba(59,123,255,0.06);
+    color: var(--text);
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 760px;
+  }
+
+  /* AI competencies */
+  .competencies-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 36px;
+  }
+  .competencies-block {
+    padding: 32px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: rgba(17,24,39,0.4);
+  }
+  .competencies-block h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--text);
+  }
+  .competencies-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .competencies-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 15px;
+    color: var(--text2);
+    line-height: 1.55;
+  }
+  .competencies-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .tech-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tech-badge {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text2);
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 8px;
+    padding: 8px 14px;
+    line-height: 1.3;
+  }
+
+  /* Education timeline */
+  .edu-timeline {
+    position: relative;
+    margin-top: 40px;
+    padding-left: 28px;
+  }
+  .edu-timeline::before {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent) 0%, var(--accent2) 50%, var(--accent3) 100%);
+    border-radius: 2px;
+    opacity: 0.5;
+  }
+  .edu-item {
+    position: relative;
+    padding: 0 0 32px 24px;
+  }
+  .edu-item:last-child { padding-bottom: 0; }
+  .edu-item::before {
+    content: '';
+    position: absolute;
+    left: -27px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 0 4px rgba(59,123,255,0.15);
+  }
+  .edu-card {
+    padding: 24px 28px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: rgba(17,24,39,0.5);
+    transition: border-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+  }
+  @media (hover: hover) {
+    .edu-card:hover {
+      border-color: rgba(59,123,255,0.25);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+    }
+  }
+  .edu-degree {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(17px, 1.6vw, 20px);
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .edu-school {
+    font-size: 14px;
+    color: var(--text2);
+    line-height: 1.6;
+  }
+
+  /* Philosophy */
+  .philosophy-block {
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .philosophy-block p {
+    font-size: clamp(17px, 1.5vw, 19px);
+    color: var(--text2);
+    line-height: 1.8;
+  }
+  .philosophy-block p:first-child {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(22px, 2.4vw, 28px);
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.35;
+  }
+
+  /* CTA */
+  .about-cta {
+    padding: clamp(64px, 8vw, 96px) 0;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    background:
+      radial-gradient(ellipse 50% 60% at 50% 100%, rgba(59,123,255,0.1) 0%, transparent 70%);
+  }
+  .about-cta h2 {
+    font-size: clamp(28px, 3.5vw, 40px);
+    margin-bottom: 16px;
+  }
+  .about-cta p {
+    color: var(--text2);
+    margin-bottom: 28px;
+    font-size: 17px;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 32px;
+    background: #2563eb;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 10px;
+    transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+    box-shadow: 0 0 32px rgba(59,123,255,0.3);
+  }
+  .btn-primary:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 0 48px rgba(59,123,255,0.45);
+  }
+
+  @media (max-width: 900px) {
+    .about-hero-grid {
+      grid-template-columns: 1fr;
+    }
+    .about-hero-photo {
+      justify-self: center;
+      max-width: 320px;
+      order: -1;
+    }
+    .experience-grid,
+    .competencies-split {
+      grid-template-columns: 1fr;
+    }
+    .nav-links a[href="/"]:not(.nav-cta),
+    .nav-links a[href="#trust"] { display: none; }
+  }
+
+  @media (max-width: 540px) {
+    .usefulness-chip { width: 100%; }
+    .competencies-block { padding: 24px; }
+    .edu-card { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Перейти к содержимому</a>
+
+<nav aria-label="Основная навигация">
+  <a href="/" class="nav-logo">AI<span>.</span>Solutions</a>
+  <div class="nav-links">
+    <a href="/">Главная</a>
+    <a href="about.html" class="is-active">Обо мне</a>
+    <a href="/#expertise">Задачи</a>
+    <a href="/#trust">Подход</a>
+    <a href="/#projects">Кейсы</a>
+    <a href="https://github.com/zuzinamd-creator" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="/#contacts" class="nav-cta">Контакты</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="about-hero">
+    <div class="container">
+      <div class="about-hero-grid">
+        <div class="about-hero-content">
+          <p class="about-hero-eyebrow">Обо мне</p>
+          <h1>Маргарита Зюзина</h1>
+          <p class="about-hero-role">AI Solutions Architect</p>
+          <div class="about-hero-text">
+            <p>Проектирую AI-системы, которые помогают компаниям автоматизировать процессы, принимать решения на основе данных и масштабировать бизнес.</p>
+            <p>За плечами — более 15 лет опыта в управлении продуктами, аналитике, маркетинге и развитии новых направлений бизнеса.</p>
+            <p>Сегодня этот опыт помогает создавать AI-решения, ориентированные не на технологии, а на измеримый бизнес-результат.</p>
+          </div>
+        </div>
+        <div class="about-hero-photo">
+          <div class="about-hero-photo-glow" aria-hidden="true"></div>
+          <div class="about-hero-photo-frame">
+            <img src="avatar.png" alt="Маргарита Зюзина — AI Solutions Architect" width="380" height="475" loading="eager" decoding="async">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Чем могу быть полезна -->
+  <section class="about-section">
+    <div class="container">
+      <div class="section-label">Экспертиза</div>
+      <h2 class="section-title">Чем могу быть полезна бизнесу</h2>
+      <div class="usefulness-grid">
+        <span class="usefulness-chip">AI-аналитика</span>
+        <span class="usefulness-chip">Автоматизация продаж</span>
+        <span class="usefulness-chip">AI-ассистенты</span>
+        <span class="usefulness-chip">Workflow Automation</span>
+        <span class="usefulness-chip">Аналитические платформы</span>
+        <span class="usefulness-chip">AI для HR</span>
+        <span class="usefulness-chip">Проектирование AI-продуктов</span>
+        <span class="usefulness-chip">Интеграция LLM в бизнес-процессы</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Почему подход отличается -->
+  <section class="about-section about-section--alt">
+    <div class="container">
+      <div class="section-label">Опыт</div>
+      <h2 class="section-title">Почему мой подход отличается</h2>
+      <p class="approach-intro">До перехода в разработку AI-решений я более 15 лет работала в сфере управления продуктами и развития бизнеса в фармацевтической отрасли.</p>
+
+      <h3 class="section-label" style="margin-bottom: 24px;">Ключевой опыт</h3>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <h3>Управление новыми продуктами</h3>
+          <p>Разработка новых продуктов от идеи до вывода на рынок, управление жизненным циклом продукта, работа с производством, поставщиками и внутренними командами.</p>
+        </article>
+        <article class="experience-card">
+          <h3>Бизнес-аналитика</h3>
+          <p>Анализ рынков, финансовых показателей, конкурентной среды, прогнозирование продаж, подготовка управленческих решений.</p>
+        </article>
+        <article class="experience-card">
+          <h3>Управление проектами</h3>
+          <p>Координация межфункциональных команд, взаимодействие с заказчиками, планирование сроков и контроль реализации проектов.</p>
+        </article>
+        <article class="experience-card">
+          <h3>Маркетинг и коммерческая стратегия</h3>
+          <p>Разработка позиционирования, стратегии продвижения, бюджетирование, оценка эффективности маркетинговых инициатив.</p>
+        </article>
+      </div>
+
+      <blockquote class="approach-closing">
+        Этот опыт позволяет мне смотреть на AI не как на технологию, а как на инструмент решения конкретных задач бизнеса.
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- AI-компетенции -->
+  <section class="about-section">
+    <div class="container">
+      <div class="section-label">Технологии</div>
+      <h2 class="section-title">AI-компетенции</h2>
+      <div class="competencies-split">
+        <div class="competencies-block">
+          <h3>Разработка AI-решений</h3>
+          <ul class="competencies-list">
+            <li>архитектура AI-систем</li>
+            <li>проектирование workflow</li>
+            <li>интеграция LLM</li>
+            <li>AI-ассистенты</li>
+            <li>RAG</li>
+            <li>AI-аналитика</li>
+          </ul>
+        </div>
+        <div class="competencies-block">
+          <h3>Технологии</h3>
+          <div class="tech-badges">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">FastAPI</span>
+            <span class="tech-badge">PostgreSQL</span>
+            <span class="tech-badge">Supabase</span>
+            <span class="tech-badge">Docker</span>
+            <span class="tech-badge">n8n</span>
+            <span class="tech-badge">Albato</span>
+            <span class="tech-badge">OpenAI</span>
+            <span class="tech-badge">Claude</span>
+            <span class="tech-badge">GitHub</span>
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">Tailwind CSS</span>
+            <span class="tech-badge">и т.д.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Образование -->
+  <section class="about-section about-section--alt">
+    <div class="container">
+      <div class="section-label">Бэкграунд</div>
+      <h2 class="section-title">Образование</h2>
+      <div class="edu-timeline">
+        <div class="edu-item">
+          <div class="edu-card">
+            <div class="edu-degree">Инженер-биотехнолог</div>
+            <div class="edu-school">Санкт-Петербургская государственная химико-фармацевтическая академия</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-card">
+            <div class="edu-degree">Менеджмент организации</div>
+            <div class="edu-school">Балтийский государственный технический университет «ВОЕНМЕХ» им. Д. Ф. Устинова</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-card">
+            <div class="edu-degree">Комплексный интернет-маркетинг</div>
+            <div class="edu-school">Санкт-Петербургский университет технологий управления и экономики</div>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-card">
+            <div class="edu-degree">Промпт-инжиниринг 3.0</div>
+            <div class="edu-school">Университет Zerocoder <span style="color: var(--accent3);">· диплом</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Философия -->
+  <section class="about-section">
+    <div class="container">
+      <div class="section-label">Подход</div>
+      <h2 class="section-title">Моя философия</h2>
+      <div class="philosophy-block">
+        <p>Я не внедряю AI ради AI.</p>
+        <p>Для меня искусственный интеллект — это инструмент решения конкретных бизнес-задач: сокращения затрат, ускорения процессов, повышения прозрачности управления и поддержки принятия решений.</p>
+        <p>Именно поэтому каждый проект начинается не с выбора модели или технологий, а с анализа процессов компании и поиска точек, где автоматизация действительно создаёт ценность.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<section class="about-cta" aria-label="Связаться">
+  <div class="container">
+    <h2>Готова обсудить ваш проект</h2>
+    <p>Расскажите о задаче — разберём, где AI даст измеримый эффект.</p>
+    <a href="/#contacts" class="btn-primary">Связаться</a>
+  </div>
+</section>
+
+</body>
+</html>

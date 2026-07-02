@@ -1,0 +1,32 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Docker orchestration (not needed inside the image)
+docker-compose*.yml
+compose*.yml
+
+# Documentation and IDE
+*.md
+.cursor
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+tmp/
+temp/

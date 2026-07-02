@@ -1,0 +1,35 @@
+name: portfolio-site
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: portfolio-site-web:${IMAGE_TAG:-latest}
+    container_name: portfolio-site-web
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "${HOST_PORT:-8081}:8080"
+    networks:
+      - portfolio-site-net
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:8080/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777,size=64k
+      - /var/cache/nginx:mode=1775,size=16m
+      - /var/run:mode=1775,size=64k
+
+networks:
+  portfolio-site-net:
+    name: portfolio-site-network
+    driver: bridge

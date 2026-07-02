@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# После подключения домена замените YOUR_DOMAIN и раскомментируйте строку ниже:
+# Sitemap: https://YOUR_DOMAIN/sitemap.xml
